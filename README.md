@@ -50,5 +50,6 @@ O que muda de uma peça para outra: o layout e a frase de fechamento. Não repet
 | 2026-11-12 prontinho te esperando | foto real do salão em tela cheia, texto creme sobre o teto (degradê marrom suave), foto se dissolvendo num pé amarelo com azulejo, frase marrom grande | "Vem pra cá!" |
 | 2026-11-12 tá todo mundo aqui | igual ao "prontinho" (versão mostarda): foto do salão cheio em tela cheia, texto creme sobre o teto, pé mostarda pequeno | "Vem pra cá!" (pedido da dona) |
 | 2026-11-21 Elaine Flor e Banda | story: vídeo real da banda em tela cheia com som, topo mostarda com logo + nome, pé mostarda com dia/hora; WhatsApp quadrado e feed: mesma ideia com foto | "Aqui no Barrio" |
+| 2026-11-22 Elaine Flor no Barrio (registro) | vídeo real da fachada à noite em tela cheia (42 s, trecho com gente passando cortado), sem barras: só logo pequena no canto e nome com véu escuro leve no pé | "No Barrio · 21/11" |
 
 Microanimações (desde 2026-10-20): estrelas pulsando e girando, foto se aproximando devagar, fundo deslizando, selo balançando, brilho na faixa a cada 4,5 s.
