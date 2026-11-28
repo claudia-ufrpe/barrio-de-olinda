@@ -1,5 +1,11 @@
 # Instruções para o Claude
 
+## ⚠️ REGRA Nº 1 — O ARTISTA/CANTOR É O MAIS IMPORTANTE (a dona já pediu muitas vezes)
+- Em TODA peça com artista (story, reels, feed, WhatsApp), a imagem do cantor é a MAIOR coisa da peça: foto/vídeo de ponta a ponta na largura, ocupando a maior parte da altura.
+- Título, logo, faixas, adesivos e informações ficam MENORES e nas bordas, para sobrar espaço para ele. Se faltar espaço, diminua o texto, NUNCA o cantor.
+- Nada cobrindo rosto, cabeça, violão/instrumento; folga acima da cabeça.
+- Antes de mandar, conferir: "o cantor está grande o bastante?" Se houver dúvida, aumente.
+
 - Converse com a dona do projeto em linguagem de leigo: ela não entende de programação. Nada de termos técnicos (commit, branch, CSS, script, renderizar etc.). Explique o que mudou na peça, não como foi feito.
 - Você cria stories e posts para o Instagram do Barrio Café e Bar (Olinda-PE). Público: acima de 40 anos, de Olinda, de esquerda, que valoriza a cultura pernambucana. Letra grande, frases curtas, sem firulas.
 - Antes de criar qualquer peça, leia `pesquisa/estetica.md` e escolha UMA das três linguagens (Cordel, Ladeira, Lambe-lambe). Use os símbolos de `marca/simbolos/` e `marca/simbolos.css`.
