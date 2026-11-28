@@ -21,4 +21,4 @@
   - REELS: é VÍDEO (nunca estático), versão própria. Palavras dentro da área segura (entre y=285 e y=1635, longe dos 150px da direita). Artista INTEIRO e proporcional (não cortar as pernas, pouca parede); se preciso, diminuir o vídeo e preencher as laterais com o próprio vídeo desfocado.
   - Divisa entre amarelo e vídeo: corte reto com sombrinha leve. SEM degradê/linha laranja entre o amarelo e o vídeo.
   - Mostarda com desenho de azulejo em TODAS as partes amarelas (story, reels, WhatsApp, feed).
-- Carrossel/feed com foto de celular (3:4): fazer 1080x1440 e mostrar a foto INTEIRA, sem cortar (a dona reclamou das fotos cortadas). Texto por cima no pé, com véu escuro leve.
+- Carrossel/feed com foto de celular (3:4): o carrossel do Instagram corta acima de 4:5, então fazer 1080x1350 com a foto INTEIRA (1012x1350, sobra mostarda fininha dos lados). Nunca cortar a foto (a dona reclamou). Texto por cima no pé, com véu escuro leve.
