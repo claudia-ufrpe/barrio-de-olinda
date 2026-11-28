@@ -1,0 +1,12 @@
+/* Selo Não é Não, o primeiro de PE: foto cheia, pé mostarda com azulejo, logo no canto */
+.peca { width: 1080px; height: 1350px; background: var(--padrao) center top / 120px 120px, var(--mostarda); }
+.peca::before { display: none; }
+.foto-show { position: absolute; left: 0; right: 0; top: 0; height: 1080px; overflow: hidden; box-shadow: 0 6px 16px rgba(74,42,26,.4); }
+.foto-show img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.logo-barrio { position: absolute; top: 36px; left: 36px; width: 150px; height: 150px; border-radius: 50%; background: var(--marrom);
+               display: grid; place-items: center; box-shadow: 0 10px 22px rgba(0,0,0,.4); }
+.logo-barrio img { width: 66%; }
+.pe { position: absolute; left: 40px; right: 40px; top: 1080px; bottom: 0; display: flex; flex-direction: column; justify-content: center; text-align: center; color: var(--marrom); }
+.pe small { font: 700 40px/1 var(--texto); letter-spacing: 5px; color: var(--marrom-medio); }
+.pe h1 { font: 900 92px/1 var(--titulo); letter-spacing: -2px; margin-top: 10px; }
+.pe p { font: 700 40px/1.1 var(--texto); margin-top: 10px; }
