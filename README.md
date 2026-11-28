@@ -55,5 +55,6 @@ O que muda de uma peça para outra: o layout e a frase de fechamento. Não repet
 | 2026-11-28 selo: primeiro de PE | carrossel 4:5 (1080x1350) com as 3 fotos 3:4 INTEIRAS e laterais mostarda fininhas (placa do selo, show, fachada), texto creme sobre véu escuro leve no pé, logo mostarda no canto | "foi aqui no Barrio!" / "Obrigado, gente!" |
 | 2026-11-28 selo: story vídeo | vídeo real da noite (placa do selo → show) em tela cheia, sem barras: logo pequena no canto e texto com véu escuro leve no pé | "foi aqui no Barrio!" |
 | 2026-11-28 Claudinha com o selo | foto da dona segurando o selo, recortada logo abaixo do selo, ocupando quase toda a tela; pé mostarda com azulejo e frase marrom | "Aqui, não é não!" |
+| 2026-11-28 Radiola de Ficha (Baracho) | feed feito em outra conversa (guardado); story igual ao feed (letreiro inclinado acima da cabeça, adesivo marrom, faixa de 3 informações); story com vídeo; WhatsApp quadrado com foto à esquerda | "Vai ser muito massa" |
 
 Microanimações (desde 2026-10-20): estrelas pulsando e girando, foto se aproximando devagar, fundo deslizando, selo balançando, brilho na faixa a cada 4,5 s.
