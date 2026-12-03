@@ -1,0 +1,25 @@
+/* Pandeirada 04/12 — pandeiro limpo em tela cheia, ondas de som saindo do pandeiro */
+.peca::before { display: none; }
+.peca { background: var(--mostarda); overflow: hidden; }
+.foto { position: absolute; }
+.foto img { width: 100%; display: block; }
+.topo, .pe { position: absolute; left: 0; right: 0; z-index: 4; background: var(--padrao) center top / 120px 120px, var(--mostarda); }
+.topo { top: 0; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.pe { bottom: 0; background-position: center bottom; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }
+.logo-barrio { position: absolute; border-radius: 50%; background: var(--marrom); display: grid; place-items: center;
+               box-shadow: 0 10px 22px rgba(74,42,26,.35); z-index: 6; }
+.logo-barrio img { width: 66%; }
+.titulo { position: absolute; z-index: 6; color: var(--marrom); }
+.titulo h1 { font: 400 var(--tam, 128px)/1 var(--cartaz); letter-spacing: 1px; display: inline-block; transform-origin: 20% 70%;
+             animation: batida 1.6s ease-in-out 1.5s infinite; }
+.titulo .quem { font: 700 var(--tq, 36px)/1.25 var(--texto); letter-spacing: 1px; margin-top: 12px; }
+.quando { position: absolute; left: 0; right: 0; text-align: center; color: var(--marrom); z-index: 6; }
+.quando .dia { font: 400 var(--td, 70px)/1 var(--cartaz); letter-spacing: 1px; }
+.quando .onde { font: 700 var(--to, 50px)/1 var(--texto); letter-spacing: 6px; margin-top: 18px; }
+/* ondas de som: anéis que saem da borda do pandeiro */
+.onda { position: absolute; z-index: 2; border-radius: 50%; border: 9px solid rgba(255,244,220,.9);
+        width: calc(var(--r) * 2); height: calc(var(--r) * 2); left: calc(var(--x) - var(--r)); top: calc(var(--y) - var(--r));
+        opacity: 0; animation: onda 3.2s ease-out infinite; }
+.onda.o2 { animation-delay: 1.07s; } .onda.o3 { animation-delay: 2.13s; }
+@keyframes onda { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(1.55); opacity: 0; } }
+@keyframes batida { 0%, 100% { transform: none; } 8% { transform: scale(1.05) rotate(-1.5deg); } 18% { transform: none; } 26% { transform: scale(1.03) rotate(1deg); } 36% { transform: none; } }
