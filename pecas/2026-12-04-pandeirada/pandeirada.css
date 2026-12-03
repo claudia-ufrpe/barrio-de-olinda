@@ -16,6 +16,7 @@
 .quando { position: absolute; left: 0; right: 0; text-align: center; color: var(--marrom); z-index: 6; }
 .quando .dia { font: 400 var(--td, 70px)/1 var(--cartaz); letter-spacing: 1px; }
 .quando .onde { font: 700 var(--to, 50px)/1 var(--texto); letter-spacing: 6px; margin-top: 18px; }
+.quando .couvert { font: 700 var(--tc, 36px)/1 var(--texto); letter-spacing: 3px; margin-top: 12px; }
 /* ondas de som: anéis que saem da borda do pandeiro */
 .onda { position: absolute; z-index: 2; border-radius: 50%; border: 9px solid rgba(255,244,220,.9);
         width: calc(var(--r) * 2); height: calc(var(--r) * 2); left: calc(var(--x) - var(--r)); top: calc(var(--y) - var(--r));
