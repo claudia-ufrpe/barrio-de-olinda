@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Story — Pandeirada no Barrio</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css">
+<style>
+.peca::before { display: none; }
+.video { position: absolute; inset: 0; }
+.topo, .pe { position: absolute; left: 0; right: 0; background: var(--padrao) center top / 120px 120px, var(--mostarda); }
+.topo { top: 0; height: 430px; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.pe { bottom: 0; height: 385px; background-position: center bottom; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }
+.logo-barrio { position: absolute; top: 150px; left: 60px; width: 160px; height: 160px; border-radius: 50%; background: var(--marrom);
+               display: grid; place-items: center; box-shadow: 0 10px 22px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.titulo { position: absolute; top: 160px; left: 250px; right: 20px; color: var(--marrom); }
+.titulo h1 { font: 400 124px/1 var(--cartaz); letter-spacing: 1px; }
+.titulo p { position: absolute; left: -190px; top: 182px; white-space: nowrap; font: 700 40px/1 var(--texto); letter-spacing: 2px; }
+/* créditos: cada nome embaixo de quem está tocando */
+.creditos { position: absolute; top: 1562px; left: 0; right: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; color: var(--marrom); text-align: center; }
+.creditos div::before { content: ""; display: block; width: 6px; height: 34px; margin: -40px auto 6px; background: var(--marrom); border-radius: 3px; }
+.creditos b { display: block; font: 400 56px/1 var(--cartaz); }
+.creditos span { display: block; font: 700 34px/1 var(--texto); margin-top: 6px; }
+.creditos i { display: block; font: 700 27px/1 var(--texto); font-style: normal; letter-spacing: 4px; margin-top: 10px; opacity: .85; }
+</style></head><body>
+<div class="peca story" data-duracao="15">
+  <div class="video" data-video="show.mp4" data-atras></div>
+  <div class="topo"></div>
+  <div class="pe"></div>
+  <div class="logo-barrio"><img src="../../marca/logo/barrio-logo-creme.png" alt="Barrio Café e Bar"></div>
+  <div class="titulo">
+    <h1 class="a-sobe">Pandeirada</h1>
+    <p class="a-sobe d1">Que sexta boa aqui no Barrio!</p>
+  </div>
+  <div class="creditos">
+    <div class="a-sobe d1"><b>Felipe</b><span>Weinberg</span><i>ZABUMBA</i></div>
+    <div class="a-sobe d2"><b>Miguel</b><span>Marinho</span><i>PANDEIRO</i></div>
+    <div class="a-sobe d3"><b>Ednardo</b><span>Dali</span><i>VIOLÃO</i></div>
+  </div>
+</div></body></html>
