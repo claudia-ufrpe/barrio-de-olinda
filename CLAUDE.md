@@ -28,3 +28,4 @@
   - Divisa entre amarelo e vídeo: corte reto com sombrinha leve. SEM degradê/linha laranja entre o amarelo e o vídeo.
   - Mostarda com desenho de azulejo em TODAS as partes amarelas (story, reels, WhatsApp, feed).
 - Carrossel/feed com foto de celular (3:4): o carrossel do Instagram corta acima de 4:5, então fazer 1080x1350 com a foto INTEIRA (1012x1350, sobra mostarda fininha dos lados). Nunca cortar a foto (a dona reclamou). Texto por cima no pé, com véu escuro leve.
+- Story de VÍDEO DO SHOW (aprovado "Perfeito" na Pandeirada, 05/12/2026): MAIS VÍDEO, MENOS AMARELO. Faixa mostarda fina no topo (~270px: logo + título + frase a partir de ~140px) e faixa mostarda fina com os nomes (~128px, entre y≈1640 e 1770); o vídeo continua por baixo até o fim da tela. Nomes como créditos, cada um embaixo de quem toca (nome grande; sobrenome · instrumento). Músicos grandes e inteiros.
