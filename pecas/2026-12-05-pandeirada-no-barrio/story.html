@@ -5,19 +5,19 @@
 .peca::before { display: none; }
 .video { position: absolute; inset: 0; }
 .topo, .pe { position: absolute; left: 0; right: 0; background: var(--padrao) center top / 120px 120px, var(--mostarda); }
-.topo { top: 0; height: 315px; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
-.pe { bottom: 0; height: 305px; background-position: center bottom; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }
-.logo-barrio { position: absolute; top: 140px; left: 50px; width: 140px; height: 140px; border-radius: 50%; background: var(--marrom);
+.topo { top: 0; height: 272px; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.pe { bottom: 150px; height: 128px; background-position: center bottom; box-shadow: 0 -6px 14px rgba(74,42,26,.35), 0 6px 14px rgba(74,42,26,.35); }
+.logo-barrio { position: absolute; top: 140px; left: 50px; width: 116px; height: 116px; border-radius: 50%; background: var(--marrom);
                display: grid; place-items: center; box-shadow: 0 10px 22px rgba(74,42,26,.35); }
 .logo-barrio img { width: 66%; }
-.titulo { position: absolute; top: 142px; left: 215px; right: 20px; color: var(--marrom); }
-.titulo h1 { font: 400 100px/1 var(--cartaz); letter-spacing: 1px; }
-.titulo p { position: absolute; left: 0; top: 108px; white-space: nowrap; font: 700 34px/1 var(--texto); letter-spacing: 2px; }
+.titulo { position: absolute; top: 138px; left: 186px; right: 20px; color: var(--marrom); }
+.titulo h1 { font: 400 84px/1 var(--cartaz); letter-spacing: 1px; }
+.titulo p { position: absolute; left: 0; top: 90px; white-space: nowrap; font: 700 29px/1 var(--texto); letter-spacing: 2px; }
 /* créditos: cada nome embaixo de quem está tocando */
-.creditos { position: absolute; top: 1648px; left: 0; right: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; color: var(--marrom); text-align: center; }
-.creditos div::before { content: ""; display: block; width: 6px; height: 26px; margin: -30px auto 4px; background: var(--marrom); border-radius: 3px; }
-.creditos b { display: block; font: 400 48px/1 var(--cartaz); }
-.creditos span { display: block; font: 700 30px/1 var(--texto); margin-top: 4px; }
+.creditos { position: absolute; top: 1665px; left: 0; right: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; color: var(--marrom); text-align: center; }
+.creditos div::before { display: none !important; content: ""; display: block; width: 6px; height: 26px; margin: -30px auto 4px; background: var(--marrom); border-radius: 3px; }
+.creditos b { display: block; font: 400 44px/1 var(--cartaz); }
+.creditos span { display: block; font: 700 26px/1 var(--texto); margin-top: 6px; }
 .creditos i { display: block; font: 700 24px/1 var(--texto); font-style: normal; letter-spacing: 4px; margin-top: 6px; opacity: .85; }
 </style></head><body>
 <div class="peca story" data-duracao="15">
@@ -30,8 +30,8 @@
     <p class="a-sobe d1">Que sexta boa aqui no Barrio!</p>
   </div>
   <div class="creditos">
-    <div class="a-sobe d1"><b>Felipe</b><span>Weinberg</span><i>ZABUMBA</i></div>
-    <div class="a-sobe d2"><b>Miguel</b><span>Marinho</span><i>PANDEIRO</i></div>
-    <div class="a-sobe d3"><b>Ednardo</b><span>Dali</span><i>VIOLÃO</i></div>
+    <div class="a-sobe d1"><b>Felipe</b><span>Weinberg · zabumba</span></div>
+    <div class="a-sobe d2"><b>Miguel</b><span>Marinho · pandeiro</span></div>
+    <div class="a-sobe d3"><b>Ednardo</b><span>Dali · violão</span></div>
   </div>
 </div></body></html>
