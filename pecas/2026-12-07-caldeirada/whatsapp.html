@@ -4,16 +4,18 @@
 <style>
 .peca { width: 1080px; height: 1080px; }
 .prato { height: 962px; }
-.prato img { width: 1080px; left: 0; top: -292px; }
+.prato { left: 24px; right: 24px; background: #000; box-shadow: 0 6px 16px rgba(74,42,26,.35); }
+.prato img { width: 1032px; left: 0; top: -282px; }
+.prato img.fundo { width: 1300px; left: -110px; top: -380px; filter: blur(18px) brightness(.9); }
 .pe { height: 118px; }
-.letreiro { top: 24px; left: 24px; padding: 12px 24px 12px 12px; gap: 16px; --tam: 76px; --tsub: 20px; }
-.logo-barrio { width: 100px; height: 100px; }
+.letreiro { top: 20px; left: 36px; padding: 10px 22px 10px 10px; gap: 14px; --tam: 64px; --tsub: 18px; }
+.logo-barrio { width: 86px; height: 86px; }
 .conteudo { position: absolute; left: 20px; right: 20px; top: 974px; }
 .ingredientes { --ting: 24px; --gap: 8px; }
 .ingredientes span { animation: none; padding: 8px 14px 6px; }
 .frase { --tfr: 36px; margin-top: 10px; }
 </style></head><body>
-<div class="peca" data-estatico>
+<div class="peca mostarda" data-estatico>
   <div class="prato"><img src="../../fotos/caldeirada-nova.jpg" alt=""></div>
   <div class="pe mostarda"></div>
   <div class="letreiro mostarda">
