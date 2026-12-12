@@ -60,5 +60,6 @@ O que muda de uma peça para outra: o layout e a frase de fechamento. Não repet
 | 2026-12-05 Pandeirada no Barrio | vídeo do show com os três músicos grandes; topo mostarda com logo e título; pé com os nomes como créditos, cada um embaixo de quem toca (nome, sobrenome, instrumento) | "Que sexta boa aqui no Barrio!" |
 | 2026-12-05 Pandeirada no Barrio (2) | vídeo em tela cheia sem faixa em cima; logo redonda no canto; etiquetas mostarda com o nome no pé de cada músico (boiando); letreiro mostarda arredondado embaixo com o título | "Sexta de batuque aqui no Barrio!" |
 | 2026-12-07 Caldeirada | foto nova em tela cheia (logo antiga apagada); letreiro mostarda arredondado no topo com logo + "Tá deliciosa a Caldeirada"; ingredientes em plaquinhas marrons pulsando; vapor subindo do prato; pé mostarda pequeno | "no tempero verde e leite de coco fresquinho" |
+| 2026-12-12 Dobradinha | reels-história: vídeo cheio (adesivos antigos cobertos), logo redonda solta + letreiro arredondado embaixo; reels-convite: letreiro no topo e embaixo; story: foto da tigela no meio sobre a própria foto desfocada, vapor, letreiros arredondados | "Vem se sentir em casa!" |
 
 Microanimações (desde 2026-10-20): estrelas pulsando e girando, foto se aproximando devagar, fundo deslizando, selo balançando, brilho na faixa a cada 4,5 s.
