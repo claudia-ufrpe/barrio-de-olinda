@@ -17,7 +17,7 @@
 - Logo do Barrio SEMPRE visível em toda peça.
 - Nada de "santinho": não colocar o artista centralizado dentro de arco/moldura/oval. Preferir cartaz de show: artista grande, sem moldura, saindo pela lateral; faixas inclinadas e letreiros.
 - O artista é o mais importante: NUNCA deixar faixa, letreiro, selo ou texto encostar na cabeça/rosto. Deixe folga acima da cabeça; se preciso, desça a foto/vídeo.
-- Imagem para WhatsApp que vai junto com texto: fazer QUADRADA (1080x1080), senão o WhatsApp corta a prévia.
+- Imagem para WhatsApp que vai junto com texto: fazer QUADRADA (1080x1080), senão o WhatsApp corta a prévia. MESMO quadrada, o WhatsApp corta ~40-60px em cima e embaixo quando vai com legenda (a dona reclamou, 17/12/2026): deixar folga de ~60px no topo e no pé (só mostarda ali), com letras e logo longe das bordas de cima e de baixo.
 - Não invente informação (preço, horário, "só hoje"). Se faltar, pergunte.
 - A FOTO É O MAIS IMPORTANTE, SEMPRE. Ela ocupa a peça inteira (tela cheia, de ponta a ponta). Nada de grandes áreas vazias de amarelo com a foto pequena ou só num pedaço. O texto vai por cima da foto (com sombra/degradê suave para ler), em blocos compactos, sem cobrir o que a foto tem de bonito.
 - Nada de faixa AMARELA inclinada sobre a foto: parece fita de "interditado". Para fechar a peça, a foto se dissolve num pé amarelo do Barrio (com azulejo) e a frase vai ali, em marrom grande.
