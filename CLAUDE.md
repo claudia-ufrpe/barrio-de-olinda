@@ -31,3 +31,4 @@
 - Story de VÍDEO DO SHOW (aprovado "Perfeito" na Pandeirada, 05/12/2026): MAIS VÍDEO, MENOS AMARELO. Faixa mostarda fina no topo (~270px: logo + título + frase a partir de ~140px) e faixa mostarda fina com os nomes (~128px, entre y≈1640 e 1770); o vídeo continua por baixo até o fim da tela. Nomes como créditos, cada um embaixo de quem toca (nome grande; sobrenome · instrumento). Músicos grandes e inteiros.
 - Textos (pedido da dona, 12/12/2026): NÃO falar mais do "ventinho da Praia dos Milagres" (ficou cansativo). Falar do conforto, do aconchego e da sensação boa de estar em casa quando se está no Barrio.
 - Jeito de escrever da dona: primeira pessoa, carinhoso e genuíno. Nada de expressões genéricas como "como a vó fazia"; ela diria "como a minha avó fazia".
+- REGRA DA PUBLICIDADE (pedido da dona, 17/12/2026): em texto de publicidade NÃO usar ponto de exclamação (!) nem de interrogação (?). Vale para legendas, textos de WhatsApp e frases das peças.
