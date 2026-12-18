@@ -62,5 +62,6 @@ O que muda de uma peça para outra: o layout e a frase de fechamento. Não repet
 | 2026-12-07 Caldeirada | foto nova em tela cheia (logo antiga apagada); letreiro mostarda arredondado no topo com logo + "Tá deliciosa a Caldeirada"; ingredientes em plaquinhas marrons pulsando; vapor subindo do prato; pé mostarda pequeno | "no tempero verde e leite de coco fresquinho" |
 | 2026-12-12 Dobradinha | reels-história: vídeo cheio (adesivos antigos cobertos), logo redonda solta + letreiro arredondado embaixo; reels-convite: letreiro no topo e embaixo; story: foto da tigela no meio sobre a própria foto desfocada, vapor, letreiros arredondados | "Vem se sentir em casa!" |
 | 2026-12-17 Ova de peixe frita | story: foto passeando devagar pelo prato (do limão à cebola), faixas mostarda finas, carimbo redondo girando "Pratos inusitados · Iguarias do Barrio" com "Vem provar" no meio; quadrado igual parado | "Vem te surpreender!" |
+| 2026-12-18 Rabada | story com o vídeo (frase e @ antigos escondidos, vídeo mais lento), topo mostarda com logo + "Rabada" balançando, vapor; WhatsApp com folga em cima e embaixo | "Se desmancha na boca" |
 
 Microanimações (desde 2026-10-20): estrelas pulsando e girando, foto se aproximando devagar, fundo deslizando, selo balançando, brilho na faixa a cada 4,5 s.
