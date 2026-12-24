@@ -1,0 +1,21 @@
+/* Feliz Natal — salão do Barrio aconchegante, pisca-pisca piscando, plaquinhas mostarda */
+.peca::before { display: none; }
+.peca { background: #2a1a10; overflow: hidden; }
+.mostarda { background: var(--padrao) center / 120px 120px, var(--mostarda); color: var(--marrom); }
+.foto-fundo { position: absolute; inset: 0; overflow: hidden; }
+.foto-fundo img { position: absolute; display: block; filter: saturate(1.12) brightness(.9); }
+.veu { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to bottom, rgba(40,22,12,.55) 0, rgba(40,22,12,.05) 25%, rgba(40,22,12,.05) 55%, rgba(40,22,12,.6) 100%); }
+.logo-barrio { border-radius: 50%; background: var(--marrom); display: grid; place-items: center; flex: none; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.miudo { font: 700 var(--tm, 28px)/1 var(--texto); letter-spacing: 4px; }
+.cartaz { font: 400 var(--tc, 80px)/1 var(--cartaz); white-space: nowrap; }
+.frase { font: 900 var(--tf, 60px)/1.08 var(--titulo); letter-spacing: -1px; }
+.placa { position: absolute; z-index: 4; border-radius: 56px; box-shadow: 0 12px 28px rgba(20,10,5,.55); overflow: hidden; }
+.placa::after { content: ""; position: absolute; top: 0; bottom: 0; width: 120px; left: -200px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.35), rgba(255,255,255,0)); transform: skewX(-20deg); animation: brilho 5s ease-in-out infinite; }
+.luzes { position: absolute; left: 0; top: 0; z-index: 3; }
+.luzes .b { animation: pisca 2.4s ease-in-out infinite; }
+.brilhos span { position: absolute; z-index: 2; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(closest-side, #fff4d6, rgba(247,197,53,0)); animation: sobe 7s linear infinite; opacity: 0; }
+@keyframes pisca { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+@keyframes brilho { 0%, 60% { left: -200px; } 100% { left: 1200px; } }
+@keyframes aproxima { from { transform: scale(1); } to { transform: scale(1.1); } }
+@keyframes sobe { 0% { transform: translateY(0) scale(.6); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-520px) scale(1.4); opacity: 0; } }
