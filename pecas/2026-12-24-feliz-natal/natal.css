@@ -39,3 +39,13 @@
 .veu { background: linear-gradient(to bottom, rgba(40,22,12,.5) 0, rgba(40,22,12,0) 24%, rgba(40,22,12,0) 60%, rgba(40,22,12,.45) 100%); }
 .foto-fundo img { filter: saturate(1.15) contrast(1.05) brightness(1); }
 .guirlanda { position: absolute; z-index: 3; filter: drop-shadow(0 8px 12px rgba(20,10,5,.5)); }
+/* Natal vermelho (pedido da dona, 24/12/2026) */
+.placa.vermelha { background: var(--padrao) center / 120px 120px, #b81d2a; color: #fff4d6; border: 5px solid #f7c535; }
+.placa.vermelha .cartaz { color: #ffe08a; text-shadow: 0 4px 0 rgba(90,8,14,.55); }
+.placa.vermelha .miudo { color: #fff4d6; }
+.placa.vermelha .frase { color: #fff4d6; text-shadow: 0 3px 0 rgba(90,8,14,.5); }
+.logo-barrio.gorro { position: relative; overflow: visible; }
+.logo-barrio .gorro-svg { position: absolute; left: -10px; top: -52px; width: calc(100% + 20px); transform: rotate(-9deg); transform-origin: 50% 90%; filter: drop-shadow(0 4px 6px rgba(40,10,10,.4)); animation: gorro 3s ease-in-out infinite alternate; }
+.pendulo b.estrela { border-radius: 0; background: radial-gradient(circle at 35% 30%, #ffe08a 0, #f7c535 45%, #b87e08 100%); clip-path: polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); box-shadow: none; filter: drop-shadow(0 8px 8px rgba(74,42,26,.45)); }
+.pendulo b.estrela::before { display: none; }
+@keyframes gorro { from { transform: rotate(-11deg); } to { transform: rotate(-5deg); } }
