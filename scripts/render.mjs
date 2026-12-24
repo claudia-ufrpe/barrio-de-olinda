@@ -23,12 +23,12 @@ for (const arq of readdirSync(pasta).filter((f) => f.endsWith(".html"))) {
   const nome = arq.replace(/\.html$/, "");
   const page = await browser.newPage();
   await page.goto(pathToFileURL(join(pasta, arq)).href);
-  await page.evaluate(() => document.fonts.ready);
+  await page.evaluate(() => Promise.all([document.fonts.ready, window.pronto]));
   const peca = page.locator(".peca");
   const { width, height } = await peca.boundingBox();
   await page.setViewportSize({ width: Math.round(width), height: Math.round(height) });
   await page.evaluate(() => document.getAnimations().forEach((a) => a.pause()));
-  const vai = (t) => page.evaluate((ms) => document.getAnimations().forEach((a) => (a.currentTime = ms)), t * 1000);
+  const vai = (t) => page.evaluate((ms) => document.getAnimations().forEach((a) => (a.currentTime = ms)), t * 1000).then(() => page.evaluate((s) => window.desenha?.(s), t)); // window.desenha(s): cena em canvas, quadro a quadro
 
   if (await page.$(".peca[data-estatico]")) {
     await vai(ANIM);

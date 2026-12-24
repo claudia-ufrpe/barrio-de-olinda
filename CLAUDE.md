@@ -33,3 +33,4 @@
 - Jeito de escrever da dona: primeira pessoa, carinhoso e genuíno. Nada de expressões genéricas como "como a vó fazia"; ela diria "como a minha avó fazia".
 - REGRA DA PUBLICIDADE (pedido da dona, 17/12/2026): em texto de publicidade NÃO usar ponto de exclamação (!) nem de interrogação (?). Vale para legendas, textos de WhatsApp e frases das peças.
 - Natal (pedido da dona, 24/12/2026): ela pediu peça NATALINA em VERMELHO, com símbolos de Natal vermelhos (gorro de Papai Noel, bolas, laço, guirlanda, pisca-pisca). Nesse caso, e só quando ela pedir, pode usar vermelho e estrela. Usar foto do Barrio CHEIO e alegre, nunca salão vazio. Letras pequenas sempre grossas (nada de letra fina).
+- Clima "mágico" (Natal, 24/12/2026): ela quer ELEGANTE, sem ser brega. Um efeito só, discreto (um fio de luz dourada), foto de dia da casa cheia com gente sorrindo e cores naturais nas pessoas, vermelho só atrás das letras. Dunas, fitas e raios de sol ela achou exagerado e brega.
