@@ -1,0 +1,27 @@
+/* Arroz de polvo — madeira da própria foto até as bordas, placas mostarda arredondadas, plaquinhas entrando dos lados */
+.peca::before { display: none; }
+.peca { background: #2a1a10; overflow: hidden; }
+.mostarda { background: var(--padrao) center / 120px 120px, var(--mostarda); color: var(--marrom); }
+.logo-barrio { border-radius: 50%; background: var(--marrom); display: grid; place-items: center; flex: none; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.miudo { font: 700 var(--tm, 28px)/1 var(--texto); letter-spacing: 4px; }
+.cartaz { font: 400 var(--tc, 80px)/1 var(--cartaz); white-space: nowrap; }
+.frase { font: 900 var(--tf, 60px)/1.05 var(--titulo); letter-spacing: -1px; }
+.placa { position: absolute; z-index: 3; border-radius: 56px; box-shadow: 0 12px 28px rgba(20,10,5,.5); }
+.fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(22px) brightness(.62) saturate(1.1); transform: scale(1.25); }
+.prato { position: absolute; left: -54px; width: 1188px; height: 1188px; display: block; filter: saturate(1.22) contrast(1.08) brightness(1.07); transform-origin: 50% 50%;
+         -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 1030px, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 150px, #000 1030px, transparent 100%); }
+.pilula { position: absolute; z-index: 3; background: var(--marrom); color: var(--mostarda-clara, #f7c535); font: 400 44px/1 var(--cartaz); padding: 20px 38px; border-radius: 50px; border: 4px solid var(--mostarda); box-shadow: 0 10px 22px rgba(20,10,5,.5); white-space: nowrap; }
+.vapor { position: absolute; z-index: 2; width: 190px; height: 280px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.5), rgba(255,255,255,0));
+         filter: blur(16px); opacity: 0; animation: vapor 4.4s ease-out infinite; }
+.vapor.v2 { animation-delay: 1.5s; } .vapor.v3 { animation-delay: 3s; }
+@keyframes vapor { 0% { transform: translateY(40px) scaleX(.7); opacity: 0; } 25% { opacity: .6; } 100% { transform: translateY(-260px) scaleX(1.3) rotate(8deg); opacity: 0; } }
+@keyframes aproxima { from { transform: scale(1); } to { transform: scale(1.06); } }
+@keyframes daEsq { 0% { transform: translateX(-900px) rotate(-4deg); } 70% { transform: translateX(14px) rotate(-4deg); } 100% { transform: translateX(0) rotate(-4deg); } }
+@keyframes daDir { 0% { transform: translateX(900px) rotate(3deg); } 70% { transform: translateX(-14px) rotate(3deg); } 100% { transform: translateX(0) rotate(3deg); } }
+@keyframes flutua { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+.janela { position: absolute; left: 0; right: 0; overflow: hidden; }
+.janela img { position: absolute; display: block; }
+.faixa { position: absolute; left: 0; right: 0; z-index: 3; }
+.faixa.cima { top: 0; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.faixa.baixo { bottom: 0; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }

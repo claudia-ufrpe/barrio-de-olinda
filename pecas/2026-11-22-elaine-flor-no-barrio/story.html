@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Story — Elaine Flor no Barrio</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css">
+<style>
+.peca::before { display: none; }
+.video { position: absolute; inset: 0; }
+/* só um véu escuro bem leve no pé para o nome ler bem; sem barras */
+.veu { position: absolute; left: 0; right: 0; bottom: 0; height: 620px;
+       background: linear-gradient(to bottom, rgba(20,10,5,0) 0, rgba(20,10,5,.55) 70%, rgba(20,10,5,.65) 100%); }
+.logo-barrio { position: absolute; top: 220px; right: 50px; width: 140px; height: 140px; border-radius: 50%; background: var(--mostarda);
+               display: grid; place-items: center; box-shadow: 0 8px 20px rgba(0,0,0,.45); }
+.logo-barrio img { width: 66%; }
+.legenda { position: absolute; left: 60px; right: 60px; top: 1440px; color: var(--creme); text-shadow: 0 3px 14px rgba(0,0,0,.6); }
+.legenda h1 { font: 900 104px/.95 var(--titulo); letter-spacing: -2px; }
+.legenda p { font: 700 42px/1 var(--texto); letter-spacing: 5px; color: var(--mostarda-clara); margin-top: 16px; }
+</style></head><body>
+<div class="peca story" data-duracao="42">
+  <div class="video" data-video="show.mp4" data-atras></div>
+  <div class="veu"></div>
+  <div class="logo-barrio"><img src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar"></div>
+  <div class="legenda">
+    <h1 class="a-sobe">Elaine Flor<br>e Banda</h1>
+    <p class="a-sobe d1">NO BARRIO · 21/11</p>
+  </div>
+</div></body></html>

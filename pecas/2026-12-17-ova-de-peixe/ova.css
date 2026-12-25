@@ -1,0 +1,21 @@
+/* Ova de peixe frita — iguarias do Barrio: foto passeando pelo prato, carimbo girando */
+.peca::before { display: none; }
+.peca { background: var(--mostarda); overflow: hidden; }
+.janela { position: absolute; left: 0; right: 0; overflow: hidden; }
+.janela img { position: absolute; top: 0; display: block; }
+.mostarda { background: var(--padrao) center / 120px 120px, var(--mostarda); color: var(--marrom); }
+.faixa { position: absolute; left: 0; right: 0; z-index: 3; }
+.faixa.cima { top: 0; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.faixa.baixo { bottom: 0; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }
+.logo-barrio { border-radius: 50%; background: var(--marrom); display: grid; place-items: center; flex: none; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.miudo { font: 700 var(--tm, 28px)/1 var(--texto); letter-spacing: 4px; }
+.cartaz { font: 400 var(--tc, 80px)/1 var(--cartaz); white-space: nowrap; }
+.frase { font: 900 var(--tf, 60px)/1.05 var(--titulo); letter-spacing: -1px; }
+/* carimbo redondo com texto em volta */
+.carimbo { position: absolute; z-index: 4; border-radius: 50%; box-shadow: 0 10px 24px rgba(20,10,5,.45); }
+.carimbo svg { width: 100%; height: 100%; display: block; }
+.carimbo .roda { transform-origin: 50% 50%; animation: roda 16s linear infinite; }
+.carimbo .meio { font-family: var(--cartaz); }
+@keyframes roda { to { transform: rotate(360deg); } }
+@keyframes passeio { from { transform: translateX(var(--de)) scale(1.04); } to { transform: translateX(var(--ate)) scale(1); } }

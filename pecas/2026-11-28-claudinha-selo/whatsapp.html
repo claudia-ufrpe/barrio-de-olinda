@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>WhatsApp — Claudinha com o selo</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css">
+<style>
+.peca { width: 1080px; height: 1080px; background: var(--padrao) center top / 120px 120px, var(--mostarda); }
+.peca::before { display: none; }
+.foto-show { position: absolute; left: 0; top: 0; bottom: 0; width: 766px; overflow: hidden; box-shadow: 6px 0 16px rgba(74,42,26,.4); }
+.foto-show img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lado { position: absolute; left: 766px; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; text-align: center; color: var(--marrom); padding: 0 20px; }
+.logo-barrio { width: 190px; height: 190px; border-radius: 50%; background: var(--marrom); display: grid; place-items: center; box-shadow: 0 10px 22px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.lado small { display: block; font: 700 30px/1.25 var(--texto); letter-spacing: 2px; color: var(--marrom-medio); }
+.lado h1 { font: 900 78px/1 var(--titulo); letter-spacing: -1px; }
+</style></head><body>
+<div class="peca" data-estatico>
+  <div class="foto-show"><img src="../../fotos/claudinha-selo.jpg" alt=""></div>
+  <div class="lado">
+    <div class="logo-barrio"><img src="../../marca/logo/barrio-logo-creme.png" alt="Barrio Café e Bar"></div>
+    <small>O PRIMEIRO SELO DE PERNAMBUCO</small>
+    <h1>Aqui,<br>não<br>é não!</h1>
+  </div>
+</div></body></html>
