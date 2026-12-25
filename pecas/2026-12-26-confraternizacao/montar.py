@@ -37,27 +37,27 @@ def pag(arq,tit,cls,attr,css,W,H,var):
   <div class="bloco"><div class="som">com o som de</div><div class="nome">Baracho</div></div>
   <div class="quando"><b class="l1">Sábado</b><b class="l2">26/12</b><b class="l3">16h</b></div>
   <div class="couvert">Couvert<br><b>R$ 15</b></div>
-  <div class="prato"><div class="cortesia">Cortesia da casa</div><div class="gratinado">Gratinado de bacalhau</div><div class="ate">servido até acabar</div></div>
+  <div class="prato"><div class="gratinado">Gratinado de bacalhau</div><div class="ate">cortesia da casa, servido até acabar</div></div>
 </div></body></html>''')
 pag('story.html','Story — Confraternização','story','data-duracao="15"','''
-.cantor { left: 178px; top: 512px; width: 920px; }
+.cantor { left: 160px; top: 512px; width: 955px; }
 .logo { left: 64px; top: 158px; width: 138px; }
 .conf { --t: 112px; left: 58px; top: 322px; }
 .bloco { left: 62px; top: 590px; } .som { --s: 50px; } .nome { --n: 122px; margin-top: 8px; }
 .quando { left: 62px; top: 812px; } .l1 { font-size: 66px; } .l2 { font-size: 92px; margin-top: 8px; } .l3 { font-size: 112px; margin-top: 8px; }
 .couvert { --c: 46px; left: 62px; top: 1130px; } .couvert b { font-size: 62px; }
-.pe { height: 420px; }
-.prato { top: 1524px; } .cortesia { --k: 46px; } .gratinado { --g: 88px; margin-top: 10px; } .ate { --a: 52px; margin-top: 8px; }
+.pe { height: 380px; }
+.prato { top: 1586px; } .gratinado { --g: 88px; } .ate { --a: 40px; margin-top: 16px; }
 ''',1080,1920,varal(1080,24,46,13,82))
 pag('whatsapp.html','WhatsApp — Confraternização','zap','data-estatico','''
 .peca { width: 1080px; height: 1080px; }
-.cantor, .cortesia { animation: none; } .varal { display: none; }
-.cantor { left: 448px; top: 84px; width: 640px; }
+.cantor { animation: none; } .varal { display: none; }
+.cantor { left: 426px; top: 84px; width: 672px; }
 .logo { left: 56px; top: 66px; width: 112px; }
 .conf { --t: 78px; left: 53px; top: 206px; }
 .bloco { left: 56px; top: 392px; } .som { --s: 36px; } .nome { --n: 82px; margin-top: 4px; }
 .quando { left: 56px; top: 540px; } .l1 { font-size: 48px; } .l2 { font-size: 66px; margin-top: 4px; } .l3 { font-size: 66px; margin-top: 4px; }
 .couvert { --c: 34px; left: 300px; top: 640px; } .couvert b { font-size: 46px; }
-.pe { height: 306px; }
-.prato { top: 792px; } .cortesia { --k: 38px; } .gratinado { --g: 86px; margin-top: 8px; } .ate { --a: 44px; margin-top: 6px; }
+.pe { height: 272px; }
+.prato { top: 842px; } .gratinado { --g: 86px; } .ate { --a: 36px; margin-top: 14px; }
 ''',1080,1080,'')

@@ -16,9 +16,7 @@
 .couvert { font: 700 var(--c)/1.12 var(--titulo); }
 .couvert b { font-weight: 900; }
 .prato { left: 0; right: 0; text-align: center; }
-.cortesia { font: 400 var(--k)/1 var(--cartaz); display: inline-block; background: #fff; padding: .34em .7em .38em; animation: pulsa 2.5s ease-in-out infinite; }
 .gratinado { font: 900 var(--g)/1 var(--titulo); letter-spacing: -.03em; white-space: nowrap; }
 .ate { font: 900 var(--a)/1 var(--titulo); }
 @keyframes vento { from { transform: rotate(-5deg) skewX(-5deg); } to { transform: rotate(5deg) skewX(5deg); } }
 @keyframes ginga { from { transform: rotate(-.9deg) scale(1); } to { transform: rotate(.9deg) scale(1.015); } }
-@keyframes pulsa { 0%,100% { transform: scale(1); } 50% { transform: scale(1.045); } }
