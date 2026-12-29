@@ -43,9 +43,9 @@ def pag(nome,cls,extra,fotos,data,conf):
 T=3.0
 rot=''.join(f'<div class="f" style="animation-delay:{i*T-.4 if i else 0:.2f}s;{"animation:none;" if i==0 else ""}z-index:{i}"><img src="f{n}.jpg" style="top:{y}px;animation-delay:{max(0,i*T-.4):.2f}s"></div>' for i,(n,y) in enumerate(F))
 pag('story.html','story','''.logo{left:44px;top:116px;width:112px} .ult{top:146px;--u:80px} .samba{top:256px;--s:208px} .ano{top:468px;--u:70px}
-.janela{top:556px;height:746px} .f{position:absolute;inset:0;overflow:hidden;animation:vem .6s cubic-bezier(.2,.8,.3,1.2) both} .f img{animation:chega 3.6s linear both}
-.grupos{top:1308px;height:440px;--g:92px;line-height:1} .hora{top:1752px;--h:42px}
+.janela{top:556px;height:826px} .f{position:absolute;inset:0;overflow:hidden;animation:vem .6s cubic-bezier(.2,.8,.3,1.2) both} .f img{animation:chega 3.6s linear both}
+.grupos{top:1384px;height:364px;--g:88px;line-height:1} .hora{top:1752px;--h:42px}
 @keyframes vem{from{transform:translateX(105%) rotate(6deg)}to{transform:none}} @keyframes chega{from{transform:scale(1)}to{transform:scale(1.08)}}''',rot,'data-duracao="15"',confete(46,2000))
-pag('whatsapp.html','zap','''.logo{left:40px;top:66px;width:130px} .ult{top:60px;--u:50px} .samba{top:112px;--s:150px} .samba span{animation:none} .ano{top:264px;--u:50px}
-.janela{top:322px;height:396px} .janela img{top:-670px}
-.grupos{top:724px;height:248px;--g:54px;line-height:1} .hora{top:976px;--h:30px} .conf{display:none}''','<img src="f80a4e2c1.jpg">','data-estatico','')
+pag('whatsapp.html','zap','''.logo{left:40px;top:66px;width:130px} .ult{top:60px;--u:50px} .samba{top:112px;--s:150px} .samba span{animation:none} .samba span:nth-child(1){transform:translateY(6px) rotate(-9deg)} .samba span:nth-child(2){transform:translateY(-8px) rotate(5deg)} .samba span:nth-child(3){transform:translateY(5px) rotate(-5deg)} .samba span:nth-child(4){transform:translateY(-7px) rotate(8deg)} .samba span:nth-child(5){transform:translateY(5px) rotate(-6deg)} .ano{top:264px;--u:50px}
+.janela{top:322px;height:458px} .janela img{top:-640px}
+.grupos{top:782px;height:192px;--g:50px;line-height:1} .hora{top:978px;--h:30px} .conf{display:none}''','<img src="f80a4e2c1.jpg">','data-estatico','')
