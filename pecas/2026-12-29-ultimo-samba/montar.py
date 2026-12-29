@@ -26,7 +26,7 @@ css='''.peca::before{display:none} .peca{background:#fff;color:var(--marrom);ove
 .grupos{left:0;right:0;text-align:center;font:900 var(--g)/1.14 var(--titulo);white-space:nowrap}
 .grupos small{display:block;font:700 .64em/1.2 var(--texto)}
 .hora{left:40px;right:40px;display:flex;justify-content:center;gap:16px} .hora b{background:var(--marrom);color:#fff;border-radius:999px;padding:.22em .6em .3em;font:400 var(--h)/1 var(--cartaz);white-space:nowrap}
-.dt{display:inline-block;background:var(--marrom);color:#fff;border-radius:16px;padding:.06em .3em .14em;margin-left:.12em;font-weight:900} .conf{left:0;top:0;width:1080px;height:0;z-index:1} .ult,.samba,.ano,.grupos,.hora,.logo,.janela{z-index:2} .conf i{position:absolute;top:-40px;border-radius:4px;animation:cai linear infinite}
+.dt{display:inline-block;background:var(--marrom);color:#fff;border-radius:16px;padding:.06em .3em .14em;margin-left:.12em;font-weight:900} .grupos{display:flex;flex-direction:column;justify-content:space-evenly} .conf{left:0;top:0;width:1080px;height:0;z-index:1} .ult,.samba,.ano,.grupos,.hora,.logo,.janela{z-index:2} .conf i{position:absolute;top:-40px;border-radius:4px;animation:cai linear infinite}
 @keyframes cai{from{transform:translate(0,0) rotate(0)}to{transform:translate(var(--x),var(--h)) rotate(720deg)}}
 @keyframes gingado{from{transform:translateY(-12px) rotate(-7deg)}to{transform:translateY(10px) rotate(7deg)}}'''
 AZ='''.peca::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23e2a210' stroke-width='2.4'%3E%3Cpath d='M60 0 120 60 60 120 0 60Z M60 26 94 60 60 94 26 60Z'/%3E%3Ccircle cx='60' cy='60' r='13'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='120' cy='0' r='20'/%3E%3Ccircle cx='0' cy='120' r='20'/%3E%3Ccircle cx='120' cy='120' r='20'/%3E%3C/g%3E%3C/svg%3E") center/180px 180px}'''
@@ -37,15 +37,15 @@ def pag(nome,cls,extra,fotos,data,conf):
 <div class="janela">{fotos}</div>
 <img class="logo" src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar">
 <div class="ult">Último</div><div class="samba">{letras}</div><div class="ano">do ano <b class="dt">Quarta, 30/12</b></div>
-<div class="grupos">Chapéu de 3<br>Olinda Samba Club<br>Turma da Farra<small>e outros convidados</small></div>
+<div class="grupos"><span>Chapéu de 3</span><span>Olinda Samba Club</span><span>Turma da Farra</span><small>e outros convidados</small></div>
 <div class="hora"><b>A partir das 16h</b><b>Couvert R$ 15</b></div>
 </div></body></html>''')
 T=3.0
 rot=''.join(f'<div class="f" style="animation-delay:{i*T-.4 if i else 0:.2f}s;{"animation:none;" if i==0 else ""}z-index:{i}"><img src="f{n}.jpg" style="top:{y}px;animation-delay:{max(0,i*T-.4):.2f}s"></div>' for i,(n,y) in enumerate(F))
 pag('story.html','story','''.logo{left:44px;top:116px;width:112px} .ult{top:146px;--u:80px} .samba{top:256px;--s:208px} .ano{top:468px;--u:70px}
 .janela{top:556px;height:746px} .f{position:absolute;inset:0;overflow:hidden;animation:vem .6s cubic-bezier(.2,.8,.3,1.2) both} .f img{animation:chega 3.6s linear both}
-.grupos{top:1314px;--g:90px;line-height:1.06} .hora{top:1752px;--h:42px}
+.grupos{top:1308px;height:440px;--g:92px;line-height:1} .hora{top:1752px;--h:42px}
 @keyframes vem{from{transform:translateX(105%) rotate(6deg)}to{transform:none}} @keyframes chega{from{transform:scale(1)}to{transform:scale(1.08)}}''',rot,'data-duracao="15"',confete(46,2000))
 pag('whatsapp.html','zap','''.logo{left:40px;top:66px;width:130px} .ult{top:60px;--u:50px} .samba{top:112px;--s:150px} .samba span{animation:none} .ano{top:264px;--u:50px}
 .janela{top:322px;height:396px} .janela img{top:-670px}
-.grupos{top:724px;--g:54px;line-height:1.02} .hora{top:976px;--h:30px} .conf{display:none}''','<img src="f80a4e2c1.jpg">','data-estatico','')
+.grupos{top:724px;height:248px;--g:54px;line-height:1} .hora{top:976px;--h:30px} .conf{display:none}''','<img src="f80a4e2c1.jpg">','data-estatico','')
