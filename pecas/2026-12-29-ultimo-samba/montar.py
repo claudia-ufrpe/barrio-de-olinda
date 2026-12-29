@@ -24,7 +24,7 @@ css='''.peca::before{display:none} .peca{background:#fff;color:var(--marrom);ove
 .samba{left:0;right:0;text-align:center;font:400 var(--s)/1 var(--cartaz);color:var(--mostarda);white-space:nowrap;text-shadow:7px 7px 0 var(--marrom),-3px -3px 0 var(--marrom),3px -3px 0 var(--marrom),-3px 3px 0 var(--marrom)}
 .samba span{display:inline-block;animation:gingado 1s ease-in-out infinite alternate}
 .grupos{left:0;right:0;text-align:center;font:900 var(--g)/1.14 var(--titulo);white-space:nowrap}
-.grupos small{display:block;font:700 .72em/1.3 var(--texto)}
+.grupos small{display:block;font:700 .64em/1.2 var(--texto)}
 .hora{left:40px;right:40px;display:flex;justify-content:center;gap:16px} .hora b{background:var(--marrom);color:#fff;border-radius:999px;padding:.22em .6em .3em;font:400 var(--h)/1 var(--cartaz);white-space:nowrap}
 .conf{left:0;top:0;width:1080px;height:0;z-index:1} .ult,.samba,.ano,.grupos,.hora,.logo,.janela{z-index:2} .conf i{position:absolute;top:-40px;border-radius:4px;animation:cai linear infinite}
 @keyframes cai{from{transform:translate(0,0) rotate(0)}to{transform:translate(var(--x),var(--h)) rotate(720deg)}}
@@ -37,15 +37,15 @@ def pag(nome,cls,extra,fotos,data,conf):
 <div class="janela">{fotos}</div>
 <img class="logo" src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar">
 <div class="ult">Último</div><div class="samba">{letras}</div><div class="ano">do ano</div>
-<div class="grupos">Chapéu de 3 · Olinda Samba Club<br>Turma da Farra<small>e outros convidados</small></div>
+<div class="grupos">Chapéu de 3<br>Olinda Samba Club<br>Turma da Farra<small>e outros convidados</small></div>
 <div class="hora"><b>A partir das 16h</b><b>Couvert R$ 15</b></div>
 </div></body></html>''')
 T=3.0
 rot=''.join(f'<div class="f" style="animation-delay:{i*T-.4 if i else 0:.2f}s;{"animation:none;" if i==0 else ""}z-index:{i}"><img src="f{n}.jpg" style="top:{y}px;animation-delay:{max(0,i*T-.4):.2f}s"></div>' for i,(n,y) in enumerate(F))
 pag('story.html','story','''.logo{left:44px;top:116px;width:112px} .ult{top:146px;--u:80px} .samba{top:256px;--s:208px} .ano{top:468px;--u:70px}
-.janela{top:556px;height:880px} .f{position:absolute;inset:0;overflow:hidden;animation:vem .6s cubic-bezier(.2,.8,.3,1.2) both} .f img{animation:chega 3.6s linear both}
-.grupos{top:1456px;--g:50px} .grupos small:first-child{display:inline} .hora{top:1684px;--h:44px}
+.janela{top:556px;height:746px} .f{position:absolute;inset:0;overflow:hidden;animation:vem .6s cubic-bezier(.2,.8,.3,1.2) both} .f img{animation:chega 3.6s linear both}
+.grupos{top:1314px;--g:90px;line-height:1.06} .hora{top:1698px;--h:42px}
 @keyframes vem{from{transform:translateX(105%) rotate(6deg)}to{transform:none}} @keyframes chega{from{transform:scale(1)}to{transform:scale(1.08)}}''',rot,'data-duracao="15"',confete(46,2000))
 pag('whatsapp.html','zap','''.logo{left:40px;top:66px;width:130px} .ult{top:60px;--u:50px} .samba{top:112px;--s:150px} .samba span{animation:none} .ano{top:264px;--u:50px}
-.janela{top:322px;height:490px} .janela img{top:-560px}
-.grupos{top:814px;--g:36px} .hora{top:950px;--h:36px} .conf{display:none}''','<img src="f80a4e2c1.jpg">','data-estatico','')
+.janela{top:322px;height:412px} .janela img{top:-670px}
+.grupos{top:742px;--g:54px;line-height:1.02} .hora{top:970px;--h:30px} .conf{display:none}''','<img src="f80a4e2c1.jpg">','data-estatico','')
