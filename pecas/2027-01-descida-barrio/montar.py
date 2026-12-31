@@ -21,7 +21,7 @@ claro='.janela{top:0;border-top:0} .janela::after{content:"";position:absolute;l
 titulo=lambda l: '<div class="bl top">'+l+'</div>'
 pag('story.html','story',claro+'''.janela{height:1690px;--v:560px} .janela img{width:1270px;left:-95px;top:0}
 .top{top:140px;height:300px;--a:76px;--b:98px} .pe{top:1680px;height:240px;--c:40px;--l:128px}''',
-titulo('<div class="a">Descida pro bar</div><div class="b">mais aconchegante</div><div class="a">de Olinda</div>')+'<div class="janela"><img src="rua.jpg"></div>'+pe)
+titulo('<div class="a">“Descida pro bar</div><div class="b">mais aconchegante</div><div class="a">de Olinda”</div>')+'<div class="janela"><img src="rua.jpg"></div>'+pe)
 pag('whatsapp.html','zap',claro+'''.janela{height:874px;--v:330px} .janela img{top:-120px}
 .top{top:55px;height:165px;--a:58px;--b:72px} .pe{top:872px;height:188px;--c:30px;--l:96px}''',
-titulo('<div class="a">Descida pro bar mais</div><div class="b">aconchegante de Olinda</div>')+'<div class="janela"><img src="rua.jpg"></div>'+pe)
+titulo('<div class="a">“Descida pro bar mais</div><div class="b">aconchegante de Olinda”</div>')+'<div class="janela"><img src="rua.jpg"></div>'+pe)
