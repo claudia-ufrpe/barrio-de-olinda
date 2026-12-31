@@ -3,7 +3,7 @@ import random,re
 from PIL import Image,ImageOps,ImageEnhance
 D='pecas/2026-12-31-feliz-ano-novo/'; U='/root/.claude/uploads/79865cd8-3c2d-5571-8d15-aba69482cff9/'; random.seed(12)
 # (arquivo, quanto subir a foto em px)
-F=[('5c598702',210),('49474647',170),('4eae7c69',110),('88a5933b',150),('9502a07a',170),('34ed8617',200),('b57eaa02',110),('0181cd09',150),
+F=[('5c598702',240),('49474647',170),('4eae7c69',110),('88a5933b',150),('9502a07a',170),('34ed8617',200),('b57eaa02',110),('0181cd09',150),
    ('c95d4ab5',110),('528575ad',210),('04e9a1ef',210),('36a32370',160),('54a6caf9',210),('ed512e03',150),('293d28ef',110)]
 for i,(n,_) in enumerate(F):
     im=ImageOps.exif_transpose(Image.open(U+n+'-image.jpg')).convert('RGB')
@@ -37,7 +37,7 @@ pag('story.html','story','''.logo{left:40px;top:118px;width:118px} .pre{top:140p
 @keyframes dir{from{transform:translateX(105%) rotate(5deg)}to{transform:none}} @keyframes esq{from{transform:translateX(-105%) rotate(-5deg)}to{transform:none}}
 @keyframes chega{from{transform:scale(1)}to{transform:scale(1.04)}}''',
 f'<div class="conf" style="top:0;height:430px">{conf(40,480)}</div><div class="conf" style="top:1630px;height:290px">{conf(22,340)}</div><div class="janela">{rot}</div>{logo}<div class="pre">Nosso muito</div><div class="tit">{letras("Obrigado")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-duracao="30"')
-pag('whatsapp.html','zap','''.logo{left:44px;top:68px;width:116px} .pre{top:62px;--p:46px;left:130px} .tit{top:116px;--t:118px;left:130px} .sub{top:246px;--s:40px;left:130px}
-.janela{top:298px;height:620px} .janela img{position:absolute;left:0;top:-468px;width:1080px}
-.fim{top:942px;--t:76px} .tit span,.fim span{animation:none}''',
+pag('whatsapp.html','zap','''.logo{left:44px;top:68px;width:116px} .pre{top:58px;--p:42px;left:130px} .tit{top:104px;--t:110px;left:130px} .sub{top:224px;--s:38px;left:130px}
+.janela{left:70px;width:940px;top:274px;height:670px;border:10px solid var(--mostarda)} .janela img{position:absolute;left:-10px;top:-430px;width:940px}
+.fim{top:958px;--t:60px} .tit span,.fim span{animation:none}''',
 f'<div class="janela"><img src="f00.jpg"></div>{logo}<div class="pre">Nosso muito</div><div class="tit">{letras("Obrigado")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-estatico')
