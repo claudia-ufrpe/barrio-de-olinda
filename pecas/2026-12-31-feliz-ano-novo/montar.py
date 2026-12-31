@@ -3,7 +3,7 @@ import random,re
 from PIL import Image,ImageOps,ImageEnhance
 D='pecas/2026-12-31-feliz-ano-novo/'; U='/root/.claude/uploads/79865cd8-3c2d-5571-8d15-aba69482cff9/'; random.seed(12)
 # (arquivo, quanto subir a foto em px)
-F=[('5c598702',240),('49474647',170),('4eae7c69',110),('88a5933b',150),('9502a07a',170),('34ed8617',200),('b57eaa02',110),('0181cd09',150),
+F=[('5c598702',210),('49474647',170),('4eae7c69',110),('88a5933b',150),('9502a07a',170),('34ed8617',200),('b57eaa02',110),('0181cd09',150),
    ('c95d4ab5',110),('528575ad',210),('04e9a1ef',210),('36a32370',160),('54a6caf9',210),('ed512e03',150),('293d28ef',110)]
 for i,(n,_) in enumerate(F):
     im=ImageOps.exif_transpose(Image.open(U+n+'-image.jpg')).convert('RGB')
