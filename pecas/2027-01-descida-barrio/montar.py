@@ -16,10 +16,10 @@ css='''.peca::before{display:none} .peca{background:#fff;color:var(--marrom);ove
 def pag(nome,cls,extra,corpo):
     open(D+nome,'w').write(f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Descida pro Barrio</title>
 <link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css"><style>{css}{extra}</style></head><body><div class="peca {cls}" data-estatico><div class="az"></div>{corpo}</div></body></html>''')
-pe='<div class="bl pe"><img src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar"><div class="c">Foto da nossa cliente e amiga<b>Celeste</b></div></div>'
+pe='<div class="bl pe"><img src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar"><div class="c">Foto da nossa cliente e amiga<b>Celeste Lelis</b>@celestelelles</div></div>'
 pag('story.html','story','''.top{top:40px;height:450px;--a:76px;--b:100px}
 .janela{top:490px;height:1160px} .janela img{top:-70px} .pe{top:1650px;height:270px;--c:42px;--l:132px}''',
 '<div class="bl top"><div class="a">Descida pro bar</div><div class="b">mais aconchegante</div><div class="a">de Olinda</div></div><div class="janela"><img src="rua.jpg"></div>'+pe)
 pag('whatsapp.html','zap','''.top{top:30px;height:240px;--a:60px;--b:74px}
-.janela{top:270px;height:640px} .janela img{top:-270px} .pe{top:910px;height:140px;--c:32px;--l:92px}''',
+.janela{top:270px;height:628px} .janela img{top:-270px} .pe{top:898px;height:132px;--c:28px;--l:88px}''',
 '<div class="bl top"><div class="a">Descida pro bar mais</div><div class="b">aconchegante de Olinda</div></div><div class="janela"><img src="rua.jpg"></div>'+pe)
