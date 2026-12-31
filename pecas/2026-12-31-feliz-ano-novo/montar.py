@@ -30,14 +30,14 @@ def pag(nome,cls,extra,corpo,data):
 logo='<img class="logo" src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar">'
 T=2.0
 rot=''.join(f'<div class="f {"" if i==0 else "e"+str(i%2)}" style="z-index:{i};animation-delay:{max(0,i*T-.3):.2f}s"><img src="f{i:02d}.jpg" style="top:-{y}px;animation-delay:{max(0,i*T-.3):.2f}s"></div>' for i,(_,y) in enumerate(F))
-pag('story.html','story','''.logo{left:40px;top:118px;width:118px} .pre{top:108px;--p:54px} .tit{top:166px;--t:146px;left:120px} .sub{top:334px;--s:50px}
+pag('story.html','story','''.logo{left:40px;top:118px;width:118px} .pre{top:108px;--p:54px;left:20px} .tit{top:166px;--t:146px;left:20px} .sub{top:334px;--s:50px;left:20px}
 .janela{top:490px;height:1150px} .f{position:absolute;inset:0;overflow:hidden} .f img{position:absolute;left:0;width:1080px;animation:chega 2.6s linear both}
 .e0{animation:esq .45s ease-out both;box-shadow:0 0 0 10px #fff} .e1{animation:dir .45s ease-out both;box-shadow:0 0 0 10px #fff}
 .fim{top:1726px;--t:108px}
 @keyframes dir{from{transform:translateX(105%) rotate(5deg)}to{transform:none}} @keyframes esq{from{transform:translateX(-105%) rotate(-5deg)}to{transform:none}}
 @keyframes chega{from{transform:scale(1)}to{transform:scale(1.04)}}''',
 f'<div class="conf" style="top:0;height:490px">{conf(40,540)}</div><div class="conf" style="top:1640px;height:280px">{conf(22,340)}</div><div class="janela">{rot}</div>{logo}<div class="pre">Nosso muito</div><div class="tit">{letras("Obrigado")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-duracao="30"')
-pag('whatsapp.html','zap','''.logo{left:44px;top:68px;width:116px} .pre{top:58px;--p:42px;left:130px} .tit{top:104px;--t:110px;left:130px} .sub{top:224px;--s:38px;left:130px}
+pag('whatsapp.html','zap','''.logo{left:44px;top:68px;width:116px} .pre{top:58px;--p:42px;left:20px;right:40px} .tit{top:104px;--t:110px;left:20px;right:40px} .sub{top:224px;--s:38px;left:20px;right:40px}
 .janela{left:100px;width:880px;top:312px;height:590px;border:10px solid var(--mostarda)} .janela img{position:absolute;left:-10px;top:-398px;width:880px}
 .fim{top:946px;--t:70px} .tit span,.fim span{animation:none}''',
 f'<div class="janela"><img src="f00.jpg"></div>{logo}<div class="pre">Nosso muito</div><div class="tit">{letras("Obrigado")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-estatico')
