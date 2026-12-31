@@ -20,6 +20,7 @@ css='''.peca::before{display:none} .peca{background:#fff;color:var(--marrom);ove
 .janela{left:0;width:1080px;overflow:hidden;border-top:10px solid var(--mostarda);border-bottom:10px solid var(--mostarda);box-sizing:border-box;background:#fff}
 .tit,.fim{left:0;right:0;text-align:center;white-space:nowrap;font:400 var(--t)/1 var(--cartaz);color:var(--mostarda);text-shadow:5px 5px 0 var(--marrom),-3px -3px 0 var(--marrom),3px -3px 0 var(--marrom),-3px 3px 0 var(--marrom)}
 .tit span,.fim span{display:inline-block;transform:translateY(var(--y)) rotate(var(--r));animation:ginga .75s ease-in-out infinite alternate} .esp{width:.28em}
+.pre{left:120px;right:0;text-align:center;font:900 var(--p)/1 var(--titulo)}
 .sub{left:0;right:0;text-align:center;font:900 var(--s)/1 var(--titulo)}
 @keyframes cai{from{transform:translateY(0) rotate(0)}to{transform:translateY(var(--h)) rotate(var(--r))}}
 @keyframes ginga{from{transform:translateY(var(--y)) rotate(var(--r))}to{transform:translateY(calc(var(--y) * -1)) rotate(calc(var(--r) * -1))}}'''
@@ -29,14 +30,14 @@ def pag(nome,cls,extra,corpo,data):
 logo='<img class="logo" src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar">'
 T=2.0
 rot=''.join(f'<div class="f {"" if i==0 else "e"+str(i%2)}" style="z-index:{i};animation-delay:{max(0,i*T-.3):.2f}s"><img src="f{i:02d}.jpg" style="top:-{y}px;animation-delay:{max(0,i*T-.3):.2f}s"></div>' for i,(_,y) in enumerate(F))
-pag('story.html','story','''.logo{left:40px;top:118px;width:118px} .tit{top:178px;--t:150px;left:120px} .sub{top:356px;--s:52px}
+pag('story.html','story','''.logo{left:40px;top:118px;width:118px} .pre{top:140px;--p:54px} .tit{top:198px;--t:146px;left:120px} .sub{top:366px;--s:50px}
 .janela{top:430px;height:1200px} .f{position:absolute;inset:0;overflow:hidden} .f img{position:absolute;left:0;width:1080px;animation:chega 2.6s linear both}
 .e0{animation:esq .45s ease-out both;box-shadow:0 0 0 10px #fff} .e1{animation:dir .45s ease-out both;box-shadow:0 0 0 10px #fff}
 .fim{top:1668px;--t:92px}
 @keyframes dir{from{transform:translateX(105%) rotate(5deg)}to{transform:none}} @keyframes esq{from{transform:translateX(-105%) rotate(-5deg)}to{transform:none}}
 @keyframes chega{from{transform:scale(1)}to{transform:scale(1.04)}}''',
-f'<div class="conf" style="top:0;height:430px">{conf(40,480)}</div><div class="conf" style="top:1630px;height:290px">{conf(22,340)}</div><div class="janela">{rot}</div>{logo}<div class="tit">{letras("Obrigada")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-duracao="30"')
-pag('whatsapp.html','zap','''.logo{left:44px;top:68px;width:116px} .tit{top:74px;--t:128px;left:130px} .sub{top:222px;--s:44px;left:130px}
-.janela{top:292px;height:626px} .janela img{position:absolute;left:0;top:-468px;width:1080px}
+f'<div class="conf" style="top:0;height:430px">{conf(40,480)}</div><div class="conf" style="top:1630px;height:290px">{conf(22,340)}</div><div class="janela">{rot}</div>{logo}<div class="pre">Nosso muito</div><div class="tit">{letras("Obrigado")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-duracao="30"')
+pag('whatsapp.html','zap','''.logo{left:44px;top:68px;width:116px} .pre{top:62px;--p:46px;left:130px} .tit{top:116px;--t:118px;left:130px} .sub{top:246px;--s:40px;left:130px}
+.janela{top:298px;height:620px} .janela img{position:absolute;left:0;top:-468px;width:1080px}
 .fim{top:942px;--t:76px} .tit span,.fim span{animation:none}''',
-f'<div class="janela"><img src="f00.jpg"></div>{logo}<div class="tit">{letras("Obrigada")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-estatico')
+f'<div class="janela"><img src="f00.jpg"></div>{logo}<div class="pre">Nosso muito</div><div class="tit">{letras("Obrigado")}</div><div class="sub">por um ano tão bonito</div><div class="fim">{letras("Feliz Ano Novo")}</div>','data-estatico')
