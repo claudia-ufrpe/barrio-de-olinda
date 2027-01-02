@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>WhatsApp — Natal mágico</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="natal.css">
+<style>
+.peca { width: 1080px; height: 1080px; }
+.casa img { left: 30px; top: -440px; width: 1110px; height: 1480px; transform-origin: 62% 56%; animation: none; }
+.fade { background:
+  linear-gradient(to top, #5e0713 0, rgba(100,8,20,.95) 13%, rgba(115,11,25,.66) 23%, rgba(125,14,28,0) 34%),
+  linear-gradient(108deg, #6d0817 0, #8f1120 20%, rgba(154,20,33,.98) 35%, rgba(176,34,38,.6) 41%, rgba(200,52,40,.14) 48%, rgba(205,60,40,0) 53%); }
+.nevoa { -webkit-mask: linear-gradient(#000 20%, transparent 34%, transparent 68%, #000 84%); }
+.sol { left: 300px; top: -300px; width: 900px; height: 900px; }
+.logo { left: 36px; top: 40px; width: 268px; }
+.titulo { --t: 152px; left: 62px; top: 326px; }
+.frase { --f: 54px; left: 66px; right: 40px; top: 822px; }
+.votos { --v: 36px; left: 66px; top: 956px; }
+</style></head><body>
+<div class="peca zap" data-estatico>
+  <div class="casa"><img src="foto.jpg" alt="Mesas cheias e gente sorrindo na calçada do Barrio"></div>
+  <div class="cheio fade"></div>
+  <div class="sol"></div>
+  <div class="nevoa"></div>
+  <canvas class="cheio"></canvas>
+  <div class="grao"></div>
+  <img class="logo" src="logo-nevada.png" alt="Barrio Café e Bar">
+  <div class="titulo"><span>Feliz</span><span>Natal</span></div>
+  <div class="frase">Obrigada por fazer<br>do Barrio a sua casa</div>
+  <div class="votos">Paz, saúde e mesa cheia</div>
+</div>
+<script src="magia.js"></script>
+<script>window.desenha = magia({ W: 1080, H: 1080, fita: [[120,330],[240,240],[430,130],[720,95],[930,130],[960,220],[860,265],[800,290],[700,300]], evita: [[50,320,520,610],[50,800,1040,1020],[380,330,1080,620]] }); desenha(1.5);
+window.pronto = Promise.all([...document.images].map((i) => i.decode()));</script>
+</body></html>

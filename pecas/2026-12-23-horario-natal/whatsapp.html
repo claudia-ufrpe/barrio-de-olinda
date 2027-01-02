@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>WhatsApp — Horário de Natal</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css"><link rel="stylesheet" href="natal.css">
+<style>
+.peca { width: 1080px; height: 1080px; }
+.foto-fundo img { left: 0; top: -60px; width: 1080px; height: 1440px; }
+.veu { background: linear-gradient(to bottom, rgba(40,22,12,.3) 0, rgba(40,22,12,0) 24%, rgba(40,22,12,0) 36%, rgba(40,22,12,.8) 56%, rgba(40,22,12,.88) 100%); }
+.topo { left: 40px; right: 40px; top: 70px; height: 180px; display: flex; align-items: center; gap: 24px; padding: 0 36px; }
+.topo .logo-barrio { width: 120px; height: 120px; }
+.topo .miudo { --tm: 24px; margin-bottom: 8px; }
+.topo .cartaz { --tc: 58px; }
+.cartao { --n: 78px; --nt: 44px; --td: 40px; --ts: 16px; --th: 42px; gap: 22px; padding: 0 28px; }
+.c1 { top: 520px; height: 106px; } .c2 { top: 636px; height: 106px; } .c3 { top: 752px; height: 106px; } .c4 { top: 868px; height: 106px; }
+.cartao .dia small { margin-top: 5px; }
+.cartao .num, .cartao::after, .placa::after { animation: none; }
+</style></head><body>
+<div class="peca" data-estatico>
+  <div class="foto-fundo"><img src="../../fotos/fachada-barrio-gente.jpg" alt=""></div>
+  <div class="veu"></div>
+  <div class="placa mostarda topo">
+    <div class="logo-barrio"><img src="../../marca/logo/barrio-logo-creme.png" alt="Barrio Café e Bar"></div>
+    <div><div class="miudo">SEMANA DO NATAL</div><div class="cartaz">Horário especial</div></div>
+  </div>
+  <div class="cartao mostarda c1"><div class="num">23</div><div class="dia">Quarta-feira</div><div class="hora">11h às 21h</div></div>
+  <div class="cartao mostarda c2"><div class="num">24</div><div class="dia">Quinta-feira<small>VÉSPERA DE NATAL</small></div><div class="hora">10h às 14h</div></div>
+  <div class="cartao fechado c3"><div class="num">25</div><div class="dia">Sexta-feira<small>FERIADO DE NATAL</small></div><div class="hora">FECHADO</div></div>
+  <div class="cartao mostarda c4"><div class="num">26</div><div class="dia">Sábado</div><div class="hora">11h às 21h</div></div>
+</div></body></html>

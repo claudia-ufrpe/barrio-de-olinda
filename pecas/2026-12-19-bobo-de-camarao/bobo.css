@@ -1,0 +1,29 @@
+/* Bobó de Camarão — sábado de sol: foto aproximando devagar, raio de sol passando, vapor e sol girando */
+.peca::before { display: none; }
+.peca { background: var(--mostarda); overflow: hidden; }
+.janela { position: absolute; left: 0; right: 0; overflow: hidden; }
+.janela img { position: absolute; display: block; }
+.mostarda { background: var(--padrao) center / 120px 120px, var(--mostarda); color: var(--marrom); }
+.faixa { position: absolute; left: 0; right: 0; z-index: 3; }
+.faixa.cima { top: 0; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.faixa.baixo { bottom: 0; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }
+.logo-barrio { border-radius: 50%; background: var(--marrom); display: grid; place-items: center; flex: none; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.miudo { font: 700 var(--tm, 28px)/1 var(--texto); letter-spacing: 4px; }
+.cartaz { font: 400 var(--tc, 80px)/1 var(--cartaz); white-space: nowrap; }
+.frase { font: 900 var(--tf, 60px)/1.05 var(--titulo); letter-spacing: -1px; }
+/* sol girando */
+.sol { position: absolute; z-index: 4; border-radius: 50%; filter: drop-shadow(0 8px 16px rgba(20,10,5,.45)); }
+.sol svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.sol .raios { transform-origin: 100px 100px; animation: roda 18s linear infinite; }
+.sol .meio { font-family: var(--cartaz); }
+/* raio de sol passando pela foto */
+.luz { position: absolute; top: -20%; bottom: -20%; width: 260px; left: -320px; z-index: 2; transform: rotate(18deg);
+       background: linear-gradient(90deg, rgba(255,235,170,0), rgba(255,235,170,.38), rgba(255,235,170,0)); animation: luz 6s ease-in-out infinite; }
+.vapor { position: absolute; z-index: 2; width: 170px; height: 260px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.5), rgba(255,255,255,0));
+         filter: blur(14px); opacity: 0; animation: vapor 4.2s ease-out infinite; }
+.vapor.v2 { animation-delay: 1.4s; } .vapor.v3 { animation-delay: 2.8s; }
+@keyframes roda { to { transform: rotate(360deg); } }
+@keyframes luz { 0% { transform: translateX(0) rotate(18deg); } 100% { transform: translateX(1700px) rotate(18deg); } }
+@keyframes vapor { 0% { transform: translateY(40px) scaleX(.7); opacity: 0; } 25% { opacity: .65; } 100% { transform: translateY(-240px) scaleX(1.3) rotate(8deg); opacity: 0; } }
+@keyframes aproxima { from { transform: scale(1) translateX(0); } to { transform: scale(1.14) translateX(-30px); } }

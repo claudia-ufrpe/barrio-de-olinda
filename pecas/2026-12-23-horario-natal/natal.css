@@ -1,0 +1,26 @@
+/* Horário de Natal — fachada do Barrio ao fundo, placa mostarda e cartões dos dias entrando */
+.peca::before { display: none; }
+.peca { background: var(--mostarda); overflow: hidden; }
+.mostarda { background: var(--padrao) center / 120px 120px, var(--mostarda); color: var(--marrom); }
+.foto-fundo { position: absolute; inset: 0; overflow: hidden; }
+.foto-fundo img { position: absolute; display: block; }
+.veu { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to bottom, rgba(40,22,12,.35) 0, rgba(40,22,12,0) 22%, rgba(40,22,12,0) 38%, rgba(40,22,12,.78) 62%, rgba(40,22,12,.88) 100%); }
+.logo-barrio { border-radius: 50%; background: var(--marrom); display: grid; place-items: center; flex: none; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.logo-barrio img { width: 66%; }
+.miudo { font: 700 var(--tm, 28px)/1 var(--texto); letter-spacing: 4px; }
+.cartaz { font: 400 var(--tc, 80px)/1 var(--cartaz); white-space: nowrap; }
+.placa { position: absolute; z-index: 3; border-radius: 56px; box-shadow: 0 12px 28px rgba(20,10,5,.5); overflow: hidden; }
+.cartao { position: absolute; left: 40px; right: 40px; z-index: 3; border-radius: 44px; box-shadow: 0 10px 24px rgba(20,10,5,.55); display: flex; align-items: center; gap: 26px; padding: 0 34px; overflow: hidden; }
+.cartao .num { flex: none; width: var(--n, 108px); height: var(--n, 108px); border-radius: 50%; background: var(--marrom); color: var(--mostarda-clara, #f7c535); display: grid; place-items: center; font: 400 var(--nt, 60px)/1 var(--cartaz); animation: pulsa 3.2s ease-in-out infinite; }
+.cartao .dia { font: 900 var(--td, 52px)/1 var(--titulo); letter-spacing: -1px; flex: 1; }
+.cartao .dia small { display: block; font: 700 var(--ts, 22px)/1 var(--texto); letter-spacing: 4px; margin-top: 8px; }
+.cartao .hora { font: 400 var(--th, 54px)/1 var(--cartaz); white-space: nowrap; }
+.cartao::after, .placa::after { content: ""; position: absolute; top: 0; bottom: 0; width: 120px; left: -200px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.35), rgba(255,255,255,0)); transform: skewX(-20deg); animation: brilho 5s ease-in-out infinite; }
+.cartao:nth-of-type(2)::after { animation-delay: .5s; } .cartao:nth-of-type(3)::after { animation-delay: 1s; }
+.fecho { position: absolute; left: 40px; right: 40px; z-index: 3; text-align: center; color: #fff4d6; font: 900 var(--tf, 44px)/1.1 var(--titulo); text-shadow: 0 3px 10px rgba(0,0,0,.6); }
+@keyframes pulsa { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@keyframes brilho { 0%, 60% { left: -200px; } 100% { left: 1200px; } }
+@keyframes aproxima { from { transform: scale(1); } to { transform: scale(1.1); } }
+.cartao.fechado { background: var(--marrom); color: #fff4d6; border: 4px solid var(--mostarda); }
+.cartao.fechado .num { background: var(--mostarda); color: var(--marrom); }
+.cartao.fechado .hora { color: var(--mostarda-clara, #f7c535); }

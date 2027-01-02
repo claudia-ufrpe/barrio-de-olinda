@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Story — Selo Não é Não</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css">
+<style>
+.peca::before { display: none; }
+.video { position: absolute; inset: 0; }
+.topo, .pe { position: absolute; left: 0; right: 0; background: var(--padrao) center top / 120px 120px, var(--mostarda); }
+.topo { top: 0; height: 330px; box-shadow: 0 6px 14px rgba(74,42,26,.35); }
+.pe { bottom: 0; height: 460px; box-shadow: 0 -6px 14px rgba(74,42,26,.35); }
+.logo-barrio { position: absolute; top: 150px; left: 60px; width: 150px; height: 150px; border-radius: 50%; background: var(--marrom);
+               display: grid; place-items: center; box-shadow: 0 10px 22px rgba(74,42,26,.35); z-index: 3; }
+.logo-barrio img { width: 66%; }
+.titulo { position: absolute; top: 152px; left: 250px; right: 40px; color: var(--marrom); }
+.titulo small { display: block; font: 700 36px/1 var(--texto); letter-spacing: 2px; color: var(--marrom-medio); }
+.titulo h1 { font: 900 92px/.95 var(--titulo); letter-spacing: -2px; margin-top: 10px; }
+.quem { position: absolute; left: 40px; right: 40px; top: 1472px; text-align: center; color: var(--marrom); }
+.quem .nomes { font: 700 44px/1.05 var(--titulo); }
+.quem .cantora { font: 700 36px/1 var(--texto); margin-top: 8px; }
+.quem .dia { font: 400 62px/1 var(--cartaz); letter-spacing: 1px; margin-top: 14px; }
+.quem .onde { font: 700 50px/1 var(--texto); letter-spacing: 3px; margin-top: 12px; }
+.quem .end { font: 600 34px/1 var(--texto); margin-top: 10px; }
+.quem .extra { font: 700 40px/1 var(--texto); margin-top: 14px; }
+.quem .extra b { font-weight: 700; }
+</style></head><body>
+<div class="peca story" data-duracao="38">
+  <div class="video" data-video="selo.mp4" data-atras></div>
+  <div class="topo"></div>
+  <div class="pe"></div>
+  <div class="logo-barrio"><img src="../../marca/logo/barrio-logo-creme.png" alt="Barrio Café e Bar"></div>
+  <div class="titulo">
+    <small class="a-sobe">CERIMÔNIA DE ENTREGA DO</small>
+    <h1 class="a-sobe d1">Selo Não é Não</h1>
+  </div>
+  <div class="quem">
+    <div class="nomes a-sobe">Viviane Farias e Dani Portela convidam</div>
+    <div class="dia a-sobe d1">SEXTA · 27/11 · 18H</div>
+    <div class="onde">AQUI NO BARRIO CAFÉ E BAR</div>
+    <div class="end">Av. Joaquim Nabuco, 5 · Varadouro · Olinda</div>
+    <div class="extra a-sobe d2">E ainda: show com a cantora Elaine Flor</div>
+  </div>
+</div></body></html>

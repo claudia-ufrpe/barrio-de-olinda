@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Story — Casa cheia de gente querida</title>
+<link rel="stylesheet" href="../../marca/barrio.css"><link rel="stylesheet" href="../../marca/simbolos.css">
+<style>
+.peca::before { display: none; }
+.peca { background: #fff; color: var(--marrom); overflow: hidden; position: relative; }
+.peca > * { position: absolute; }
+.janela { left: 0; top: 318px; width: 1080px; height: 1330px; overflow: hidden; }
+.f { position: absolute; inset: 0; overflow: hidden; }
+.f img { position: absolute; left: 0; width: 1080px; display: block; animation: chega 3.2s linear both; }
+.entra1 { animation: direita .7s cubic-bezier(.2,.75,.25,1) both; box-shadow: 0 0 0 10px #fff; }
+.entra0 { animation: esquerda .7s cubic-bezier(.2,.75,.25,1) both; box-shadow: 0 0 0 10px #fff; }
+.varal { left: 0; top: 0; filter: drop-shadow(0 6px 6px rgba(30,15,8,.35)); }
+.band { animation: vento 2.6s ease-in-out infinite alternate; }
+.logo { left: 58px; top: 122px; width: 150px; }
+.titulo { left: 252px; top: 124px; font: 900 86px/.94 var(--titulo); letter-spacing: -.03em; white-space: nowrap; }
+.azulejo { left: 0; top: 0; width: 1080px; height: 318px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23e2a210' stroke-width='2.4'%3E%3Cpath d='M60 0 120 60 60 120 0 60Z M60 26 94 60 60 94 26 60Z'/%3E%3Ccircle cx='60' cy='60' r='13'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='120' cy='0' r='20'/%3E%3Ccircle cx='0' cy='120' r='20'/%3E%3Ccircle cx='120' cy='120' r='20'/%3E%3C/g%3E%3C/svg%3E") center / 180px 180px; opacity: .3; }
+.pe { left: 0; right: 0; top: 1648px; bottom: 0; background: var(--padrao) center / 120px 120px, var(--mostarda); }
+.fim { left: 0; right: 0; top: 1672px; text-align: center; font: 900 66px/1 var(--titulo); letter-spacing: -.02em; }
+@keyframes chega { from { transform: scale(1); } to { transform: scale(1.03); } }
+@keyframes direita { from { transform: translateX(125%) rotate(5deg); } to { transform: none; } }
+@keyframes esquerda { from { transform: translateX(-125%) rotate(-5deg); } to { transform: none; } }
+@keyframes vento { from { transform: rotate(-6deg) skewX(-6deg); } to { transform: rotate(6deg) skewX(6deg); } }
+</style></head><body>
+<div class="peca story" data-duracao="15">
+  <div class="azulejo"></div><div class="pe"></div>
+  <div class="janela"><div class="f " style="animation-delay:-0.35s"><img src="fotos/1.jpg" alt="" style="top:-60px;transform-origin:50% 45%;animation-delay:0.00s"></div><div class="f entra1" style="animation-delay:2.15s"><img src="fotos/2.jpg" alt="" style="top:-60px;transform-origin:52% 48%;animation-delay:2.15s"></div><div class="f entra0" style="animation-delay:4.65s"><img src="fotos/3.jpg" alt="" style="top:-40px;transform-origin:50% 45%;animation-delay:4.65s"></div><div class="f entra1" style="animation-delay:7.15s"><img src="fotos/4.jpg" alt="" style="top:-60px;transform-origin:45% 48%;animation-delay:7.15s"></div><div class="f entra0" style="animation-delay:9.65s"><img src="fotos/5.jpg" alt="" style="top:-50px;transform-origin:50% 45%;animation-delay:9.65s"></div><div class="f entra1" style="animation-delay:12.15s"><img src="fotos/6.jpg" alt="" style="top:-90px;transform-origin:48% 55%;animation-delay:12.15s"></div></div>
+  <svg class="varal" width="1080" height="600" viewBox="0 0 1080 600"><path d="M-20,310 Q540.0,378 1100,310" fill="none" stroke="#4a2a1a" stroke-width="4"/><g class="band" style="transform-origin:23px 311px;animation-delay:-0.94s"><path d="M-13,311 L59,319 L59,391 L23,365 L-13,383Z" fill="#e2a210"/></g><g class="band" style="transform-origin:109px 320px;animation-delay:-0.41s"><path d="M73,320 L145,327 L145,399 L109,374 L73,392Z" fill="#ffffff"/></g><g class="band" style="transform-origin:195px 328px;animation-delay:-1.58s"><path d="M159,328 L232,334 L232,406 L195,381 L159,400Z" fill="#4a2a1a"/></g><g class="band" style="transform-origin:282px 335px;animation-delay:-0.62s"><path d="M245,335 L318,339 L318,411 L282,387 L245,407Z" fill="#f7c535"/></g><g class="band" style="transform-origin:368px 339px;animation-delay:-0.27s"><path d="M332,339 L404,342 L404,414 L368,391 L332,411Z" fill="#e2a210"/></g><g class="band" style="transform-origin:454px 342px;animation-delay:-1.61s"><path d="M418,342 L490,344 L490,416 L454,393 L418,414Z" fill="#ffffff"/></g><g class="band" style="transform-origin:540px 344px;animation-delay:-3.67s"><path d="M504,344 L576,344 L576,416 L540,394 L504,416Z" fill="#4a2a1a"/></g><g class="band" style="transform-origin:626px 344px;animation-delay:-3.20s"><path d="M590,344 L662,342 L662,414 L626,393 L590,416Z" fill="#f7c535"/></g><g class="band" style="transform-origin:712px 342px;animation-delay:-3.06s"><path d="M676,342 L748,339 L748,411 L712,391 L676,414Z" fill="#e2a210"/></g><g class="band" style="transform-origin:798px 339px;animation-delay:-0.89s"><path d="M762,339 L835,335 L835,407 L798,387 L762,411Z" fill="#ffffff"/></g><g class="band" style="transform-origin:885px 334px;animation-delay:-2.15s"><path d="M848,334 L921,328 L921,400 L885,381 L848,406Z" fill="#4a2a1a"/></g><g class="band" style="transform-origin:971px 327px;animation-delay:-1.11s"><path d="M935,327 L1007,320 L1007,392 L971,374 L935,399Z" fill="#f7c535"/></g><g class="band" style="transform-origin:1057px 319px;animation-delay:-0.69s"><path d="M1021,319 L1093,311 L1093,383 L1057,365 L1021,391Z" fill="#e2a210"/></g></svg>
+  <img class="logo" src="../../marca/logo/barrio-logo-marrom.png" alt="Barrio Café e Bar">
+  <div class="titulo">Casa cheia<br>de gente querida</div>
+  <div class="fim">Obrigada por tanta alegria</div>
+</div></body></html>

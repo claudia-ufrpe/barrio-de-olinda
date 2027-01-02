@@ -1,0 +1,21 @@
+/* Natal mágico — a casa cheia dissolve no vermelho; luz dourada; neve só no barril da logo. Sem barras, sem desenhinhos. */
+.peca::before { display: none; }
+.peca { background: #7c0d1a; color: #fff3dc; overflow: hidden; position: relative; }
+.peca > * { position: absolute; }
+.cheio { inset: 0; }
+.foto { display: none; }
+.casa { overflow: hidden; inset: 0; }
+.casa img { position: absolute; display: block; animation: chega 15s cubic-bezier(.35,0,.65,1) both; }
+.nevoa { inset: -20%; background: url(nevoa.png) 0 0 / 1200px 1200px; mix-blend-mode: screen; animation: deriva 15s linear both; }
+.sol { border-radius: 50%; background: radial-gradient(closest-side, rgba(255,196,120,.62), rgba(255,120,70,.26) 42%, rgba(255,90,60,0)); mix-blend-mode: screen; animation: respira 7.5s ease-in-out infinite; }
+.grao { inset: 0; background: url(grao.png); mix-blend-mode: overlay; opacity: .85; }
+.logo { filter: drop-shadow(0 5px 14px rgba(50,0,8,.5)); }
+.titulo { font: 900 var(--t)/.86 var(--titulo); letter-spacing: -.035em; color: #fff6e4; text-shadow: 0 0 60px rgba(255,190,110,.45), 0 4px 22px rgba(70,0,12,.4); }
+.titulo span { display: block; background: linear-gradient(100deg, #fff6e4 0 40%, #ffd88f 50%, #fff6e4 60%) 100% 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; padding: .06em .08em .12em 0; margin-bottom: -.18em; animation: reluz 7.5s ease-in-out infinite; }
+.titulo { text-shadow: none; filter: drop-shadow(0 4px 18px rgba(70,0,12,.45)); }
+.frase { font: 900 var(--f)/1.1 var(--titulo); letter-spacing: -.012em; text-shadow: 0 2px 18px rgba(60,0,10,.6); }
+.votos { font: 700 var(--v)/1.2 var(--titulo); color: #ffd592; text-shadow: 0 2px 14px rgba(60,0,10,.7); }
+@keyframes chega { from { transform: scale(1); } to { transform: scale(1.07); } }
+@keyframes deriva { from { transform: translate(0,0); } to { transform: translate(-150px,-70px); } }
+@keyframes respira { 0%,100% { opacity: .8; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+@keyframes reluz { 0%,15% { background-position: 100% 0; } 75%,100% { background-position: 0 0; } }
